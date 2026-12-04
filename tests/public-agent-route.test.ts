@@ -86,7 +86,7 @@ describe("public agent routes", () => {
     const portfolio = readFileSync("src/components/PortfolioApp.tsx", "utf8");
 
     expect(portfolio.match(/<h1\b/g)).toHaveLength(1);
-    expect(portfolio).toContain("Agent portfolio earnings tracker");
+    expect(portfolio).toContain("x402 AI agent earnings tracker");
     expect(portfolio).not.toMatch(/<h1[^>]+(?:sr-only|hidden)/);
   });
 

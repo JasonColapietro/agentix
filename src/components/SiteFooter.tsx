@@ -4,7 +4,7 @@ import { builderLinks, estateLinks } from "@/lib/site";
 
 export function SiteFooter({ sourceLabel, asOf }: { sourceLabel: string; asOf?: string }) {
   return (
-    <footer style={{ borderTop: "1px solid var(--hairline)" }} className="mt-16">
+    <footer style={{ borderTop: "1px solid var(--hairline)" }} className="mt-12">
       <SuedeNetwork />
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 text-sm sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col gap-1">
@@ -19,7 +19,7 @@ export function SiteFooter({ sourceLabel, asOf }: { sourceLabel: string; asOf?: 
             <a href={estateLinks.founder} style={{ color: "var(--text-muted)", textDecoration: "underline" }}>
               Jason Colapietro
             </a>
-            , founder of Suede AI
+            , founder of Suede
           </span>
         </div>
 

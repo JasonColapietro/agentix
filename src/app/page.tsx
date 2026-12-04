@@ -3,6 +3,7 @@ import { PortfolioApp } from "@/components/PortfolioApp";
 import { SITE_URL } from "@/lib/site";
 import { HOME_KEYWORDS } from "@/lib/seo-keywords";
 import { HOME_JSON_LD } from "@/lib/home-seo";
+import { FAQ_JSON_LD, TrackerGuide } from "@/components/TrackerGuide";
 
 export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/` },
@@ -14,10 +15,16 @@ export const metadata: Metadata = {
 export default function DashboardPage() {
   return (
     <>
-      <PortfolioApp />
+      <PortfolioApp>
+        <TrackerGuide />
+      </PortfolioApp>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_JSON_LD).replace(/</g, "\\u003c") }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD).replace(/</g, "\\u003c") }}
       />
     </>
   );

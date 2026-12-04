@@ -3,7 +3,7 @@ import { CONTENT_LAST_MODIFIED, SITE_URL } from "@/lib/site";
 const SITE_NAME = "Agentix";
 export const DEFAULT_TITLE = "Agentix: x402 AI Agent Earnings Tracker for USDC on Base";
 export const DEFAULT_DESCRIPTION =
-  "The portfolio tracker for the x402 agents you've launched. Total USDC earned on Base, calls, per-agent performance, status, and trend. One screen.";
+  "Track the USDC your x402 pay-per-call agents earn on Base. Paid calls, revenue trends, goals and an S to F grade for every AI agent, on one free dashboard.";
 
 /**
  * Site-wide WebSite node and the homepage WebPage. Agent profile pages add

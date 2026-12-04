@@ -13,7 +13,7 @@ describe("founder attribution", () => {
       "utf8",
     );
     expect(source).toMatch(
-      /Built by\{" "\}\s*<a href=\{estateLinks\.founder\}[^>]*>\s*Jason Colapietro\s*<\/a>\s*, founder of Suede AI/,
+      /Built by\{" "\}\s*<a href=\{estateLinks\.founder\}[^>]*>\s*Jason Colapietro\s*<\/a>\s*, founder of Suede\b/,
     );
   });
 });
