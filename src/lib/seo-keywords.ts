@@ -31,12 +31,12 @@ export function withBrand(terms: readonly string[]): string[] {
 
 /** Dashboard at `/`: the x402 agent portfolio earnings tracker. */
 export const HOME_KEYWORDS: readonly string[] = withBrand([
-  "agent earnings tracker",
-  "x402 agent portfolio tracker",
-  "x402 agent payments",
-  "ai agent earnings",
-  "usdc earnings on base",
+  "x402 agent earnings tracker",
+  "ai agent earnings tracker",
   "ai agent performance dashboard",
+  "ai agent grading",
+  "pay-per-call agents",
+  "usdc on base",
 ]);
 
 /** Example agent profile at `/agent/[id]`. */

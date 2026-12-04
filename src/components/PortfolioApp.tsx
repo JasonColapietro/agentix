@@ -1,9 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { clearAll, examplePortfolio, readPortfolio, type LocalView } from "@/lib/data/local-store";
 import type { GradeLetter } from "@/lib/data/types";
 import { num, usd } from "@/lib/format";
+import { BUILDER_URL } from "@/lib/site";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { DeltaPill } from "@/components/ui";
@@ -20,7 +21,7 @@ function formatAsOf(iso: string): string {
 
 const GRADE_WORD: Record<GradeLetter, string> = { S: "Exceptional", A: "Strong", B: "Solid", C: "Fair", D: "Weak", F: "Failing" };
 
-export function PortfolioApp() {
+export function PortfolioApp({ children }: { children?: ReactNode }) {
   const [view, setView] = useState<LocalView>(() => examplePortfolio());
   const refresh = useCallback(() => setView(readPortfolio(new Date())), []);
 
@@ -46,13 +47,15 @@ export function PortfolioApp() {
         <header className="mb-8">
           <p className="eyebrow mb-3">Portfolio · as of {asOf}</p>
           <h1 className="display mb-3" style={{ fontSize: "var(--text-h1)" }}>
-            Agent portfolio earnings tracker
+            x402 AI agent earnings tracker
           </h1>
-          <p className="mb-3" style={{ color: "var(--text-muted)", fontSize: "var(--text-sm)" }}>
-            This is the earnings tracker. To build and launch an agent, go to{" "}
-            <a href="https://suedeai.app" target="_blank" rel="noreferrer" style={{ color: "var(--text-muted)", textDecoration: "underline" }}>
-              agents.suedeai.ai
-            </a>.
+          <p className="mb-5 max-w-3xl" style={{ color: "var(--text-muted)" }}>
+            See the USDC every pay-per-call agent earns on Base, its paid calls and an S to F grade, on one screen. Build
+            and launch the agents in{" "}
+            <a href={BUILDER_URL} style={{ color: "var(--text-primary)", textDecoration: "underline" }}>
+              Suede Agent Studio
+            </a>
+            , then track them here.
           </p>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex items-center gap-5">
@@ -109,6 +112,7 @@ export function PortfolioApp() {
             </button>
           </div>
         ) : null}
+        {children}
       </main>
       <SiteFooter sourceLabel={examples ? "seed data (demo)" : "your entries · saved in this browser"} asOf={asOf} />
     </>

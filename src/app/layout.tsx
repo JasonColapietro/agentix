@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   authors: [{ name: "Jason Colapietro", url: "https://github.com/JasonColapietro" }],
   creator: "Jason Colapietro",
-  publisher: "Suede AI",
+  publisher: "Suede",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -86,8 +86,8 @@ const jsonLd = {
 
       "@type": "Organization",
       "@id": SUEDE_ORG_ID,
-      name: "Suede AI",
-      alternateName: ["Suede Labs AI","Suede Labs","Suede"],
+      name: "Suede",
+      alternateName: ["Suede AI","Suede Labs AI","Suede Labs"],
       url: "https://suedeai.ai",
       foundingDate: "2024",
       founder: { "@id": JASON_PERSON_ID },
@@ -98,7 +98,7 @@ const jsonLd = {
       name: "Jason Colapietro",
       alternateName: ["Johnny Suede"],
       url: "https://suedeai.ai/founder",
-      jobTitle: "Founder and CEO, Suede AI",
+      jobTitle: "Founder and CEO, Suede",
       sameAs: [
         "https://www.wikidata.org/wiki/Q140235755",
         "https://www.crunchbase.com/person/jason-colapietro-d83e",
