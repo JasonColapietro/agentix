@@ -13,6 +13,22 @@ export const SIBLING_SITES = [
   { href: "https://podcast.suedeai.ai/", label: "Suede podcast" },
 ] as const;
 
+/**
+ * Suede Agent Studio's four clusters on suedeai.app/features and the product
+ * sites closest to Agentix (hub with four clusters, owner decision 2026-12-05).
+ */
+export const STUDIO_CLUSTERS = [
+  { href: "https://suedeai.app/features#product-sites-find", label: "find customers" },
+  { href: "https://suedeai.app/features#product-sites-answer", label: "answer and book" },
+  { href: "https://suedeai.app/features#product-sites-sell", label: "sell and get paid" },
+  { href: "https://suedeai.app/features#product-sites-grow", label: "market and grow" },
+] as const;
+
+export const STUDIO_PRODUCT_SITES = [
+  { href: "https://workflows.suedeai.app/", label: "AI workflow builder" },
+  { href: "https://companies.suedeai.app/", label: "AI companies" },
+] as const;
+
 export function SuedeNetwork() {
   return (
     <section
@@ -36,6 +52,18 @@ export function SuedeNetwork() {
         Suede ranks among <a href="https://clutch.co/profile/suede-ai-seo" style={link}>Clutch</a>&apos;s{" "}
         <a href="https://clutch.co/consulting/ai/florida" style={link}>Top 30 AI Consultants in Florida</a> and{" "}
         <a href="https://clutch.co/us/consulting/ai" style={link}>Top 50 AI Consultants nationwide</a> (November 2026).
+      </p>
+      <p className="mt-2" style={muted}>
+        <a href="https://suedeai.app/" style={link}>Suede Agent Studio</a> runs the rest of the business: tools to{" "}
+        {STUDIO_CLUSTERS.map((cluster, i) => (
+          <span key={cluster.href}>
+            {i === 0 ? "" : i === STUDIO_CLUSTERS.length - 1 ? " and " : ", "}
+            <a href={cluster.href} style={link}>{cluster.label}</a>
+          </span>
+        ))}
+        . Agent builders start with the{" "}
+        <a href={STUDIO_PRODUCT_SITES[0].href} style={link}>{STUDIO_PRODUCT_SITES[0].label}</a> and{" "}
+        <a href={STUDIO_PRODUCT_SITES[1].href} style={link}>{STUDIO_PRODUCT_SITES[1].label}</a>.
       </p>
       <p className="mt-2" style={muted}>
         More from Suede:{" "}
