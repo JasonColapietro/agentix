@@ -7,7 +7,7 @@ const muted = { color: "var(--text-muted)" } as const;
 const link = { color: "var(--text-primary)", textDecoration: "underline" } as const;
 
 export const SIBLING_SITES = [
-  { href: "https://optimize.suedeai.ai/", label: "Suede Scan AI readiness check" },
+  { href: "https://suedeai.agency/audit", label: "Free GEO audit" },
   { href: "https://docs.suedeai.ai/", label: "Suede developer docs" },
   { href: "https://signal.suedeai.ai/", label: "Suede Signal" },
   { href: "https://podcast.suedeai.ai/", label: "Suede podcast" },

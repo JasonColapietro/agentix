@@ -9,11 +9,11 @@
  * https://suedeai.ai/seo/evidence (or the linked source) supports, with the
  * proof link inline. tests/notes.test.ts guards length, naming and schema.
  */
-import { SITE_URL } from "@/lib/site";
+import { CONTENT_LAST_MODIFIED, SITE_URL } from "@/lib/site";
 
 export const NOTES_PUBLISHED = "2026-11-14";
 /** Last content change to the notes; feeds JSON-LD dateModified. */
-export const NOTES_MODIFIED = "2026-11-15";
+export const NOTES_MODIFIED = CONTENT_LAST_MODIFIED.notes;
 
 export type NoteBlock =
   | { type: "h2"; text: string }
@@ -167,7 +167,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "If you want a second opinion on whether your agent is findable by customers at all, the [Suede Scan AI readiness check](https://optimize.suedeai.ai/) grades the site the agent lives on, and [Suede AI's developer docs](https://docs.suedeai.ai/) cover the tool and MCP side.",
+        text: "Run a [free GEO audit](https://suedeai.agency/audit) to check whether AI crawlers can read the homepage that introduces your agent. [Suede’s developer docs](https://docs.suedeai.ai/) cover the tools and MCP setup.",
       },
       { type: "h2", text: "Your next step" },
       {
@@ -378,7 +378,7 @@ export const NOTES: Note[] = [
           PROOF.prs +
           "), and Business Insider covered Jason Colapietro opening Suede's SEO cohort in September 2026. Coverage is collected in the [Suede AI press kit](" +
           PROOF.press +
-          "). Sister projects worth a look: the [Suede Scan AI readiness check](https://optimize.suedeai.ai/) and the [Suede podcast](https://podcast.suedeai.ai/).",
+          "). Check your homepage with a [free GEO audit](https://suedeai.agency/audit) or listen to the [Suede podcast](https://podcast.suedeai.ai/).",
       },
       { type: "h2", text: "Your next step" },
       {
@@ -468,7 +468,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Calibrate the graders before you trust the grade" },
       {
         type: "p",
-        text: "Have two people score the same ten conversations independently: ideally the practice manager and a front-desk lead. Where their scores differ by more than one point on a turn, the rubric wording is too vague. Rewrite that line and score again. A rubric two people cannot apply the same way produces a number that means nothing, which is the same lesson Suede Scan follows when it explains [what an AI readiness score measures](https://optimize.suedeai.ai/notes/what-an-ai-readiness-score-measures) and what it cannot see.",
+        text: "Have two people score the same ten conversations independently, ideally the practice manager and a front-desk lead. Where their scores differ by more than one point on a turn, the rubric wording is too vague. Rewrite that line and score again. For another example of how to interpret a score, see [what an AI readiness score measures](https://suedeai.agency/field-notes/what-an-ai-readiness-score-measures).",
       },
       { type: "h2", text: "Pass lines for a limited launch" },
       {
@@ -589,7 +589,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "Handoffs also expose website gaps. If half the handoffs are customers asking which towns you serve, the site does not say it clearly. Suede Scan's [five site fixes for West Palm Beach and Jupiter businesses](https://optimize.suedeai.ai/notes/five-website-fixes-west-palm-beach-jupiter) start with exactly that kind of missing information.",
+        text: "Handoffs also expose website gaps. If half the handoffs are customers asking which towns you serve, the site does not say it clearly. See [five site fixes for West Palm Beach and Jupiter businesses](https://suedeai.agency/field-notes/five-website-fixes-west-palm-beach-jupiter) for ways to make local service details easier to find.",
       },
       { type: "h2", text: "Why Suede AI designs handoffs this way" },
       {

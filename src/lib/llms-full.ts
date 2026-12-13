@@ -64,7 +64,7 @@ function agentSection(index: number): string {
       "",
       `Earnings tracking: ${profile.earningsNote} The example window sums to ${num(calls)} calls and ${usd(net)} in creator share. These figures are illustrative sample data, not real revenue.`,
       "",
-      `Build one like it: ${profile.buildTip} Agents like this are built and launched in Suede AI Agent Studio (${BUILDER_URL}).`,
+      `Build one like it: ${profile.buildTip} Build and launch an agent in Suede Agent Studio (${BUILDER_URL}).`,
     );
   }
   return lines.join("\n");
@@ -103,7 +103,7 @@ export function buildLlmsFull(): string {
     "",
     "Grading: every agent earns an S to F grade from five dimensions: revenue (30%), growth (20%), consistency (15%), reliability (20%) and activity (15%). The portfolio grade is the revenue-weighted blend. Draft, down and paused agents are capped so a dead endpoint cannot grade well.",
     "",
-    `To build and launch an agent, use Suede AI Agent Studio at ${BUILDER_URL}. Agentix is where you watch what it earns.`,
+    `Use Suede Agent Studio at ${BUILDER_URL} to build and launch an agent. Record its calls and earnings in Agentix.`,
     "",
     "Example agents:",
     ...agents.map(({ agent }) => `- [${agent.name}](${agentPath(agent.id)}): ${agent.category}, ${usdPrecise(agent.priceUsdc)} per call`),
@@ -141,7 +141,7 @@ export function buildLlmsFull(): string {
     `URL: ${SITE_URL}/ai-instructions`,
     `Last updated: ${CONTENT_LAST_MODIFIED.aiInstructions}`,
     "",
-    "Agentix is a browser-local portfolio tracker for agents, with manually recorded calls, earnings and performance grades. The public example profiles and their earnings are illustrative, not live settlements or evidence of customer revenue. Agentix is distinct from Suede AI Agent Studio at agents.suedeai.ai.",
+    `Agentix stores the calls and earnings you enter in your browser and calculates performance grades. The public example profiles and their earnings are illustrative, not live settlements or evidence of customer revenue. To build and launch an agent, use Suede Agent Studio at ${BUILDER_URL}.`,
     "",
     "Link to the specific page that supports a statement and keep its dates and qualifications. Check the current product page for availability and terms.",
   ];

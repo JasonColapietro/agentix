@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import React from "react";
 import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
-import { NOTES, NOTES_INDEX, noteJsonLd, notePath, notePlainText, notesIndexJsonLd } from "@/lib/notes";
+import { NOTES, NOTES_INDEX, NOTES_MODIFIED, noteJsonLd, notePath, notePlainText, notesIndexJsonLd } from "@/lib/notes";
 import { SITE_URL } from "@/lib/site";
 
 Object.assign(globalThis, { React });
@@ -41,7 +41,7 @@ describe("notes articles", () => {
     "chat-agent-evaluation-rubric-wellington-clinic": {
       town: /Wellington/,
       crossLinks: [
-        "https://optimize.suedeai.ai/notes/what-an-ai-readiness-score-measures",
+        "https://suedeai.agency/field-notes/what-an-ai-readiness-score-measures",
         "https://docs.suedeai.ai/notes/mcp-for-agencies-south-florida",
       ],
     },
@@ -49,7 +49,7 @@ describe("notes articles", () => {
       town: /Palm Beach County/,
       crossLinks: [
         "https://jasoncolapietro.github.io/palm-and-peak-roofing/notes/storm-season-roofing-web-pages.html",
-        "https://optimize.suedeai.ai/notes/five-website-fixes-west-palm-beach-jupiter",
+        "https://suedeai.agency/field-notes/five-website-fixes-west-palm-beach-jupiter",
       ],
     },
   } as const;
@@ -103,6 +103,7 @@ describe("notes articles", () => {
       expect(post.author).toEqual({ "@id": "https://suedeai.ai/founder#person" });
       expect(post.publisher).toEqual({ "@id": "https://suedeai.ai/#organization" });
       expect(post.datePublished).toBe(note.published ?? "2026-11-14");
+      expect(post.dateModified).toBe(NOTES_MODIFIED);
       expect(post.mainEntityOfPage).toEqual({ "@id": `${notePath(note.slug)}#webpage` });
       expect(graph.some((n) => n["@type"] === "BreadcrumbList")).toBe(true);
       // never mint new Person or Organization nodes
@@ -116,8 +117,9 @@ describe("notes articles", () => {
     const entries = sitemap();
     const urls = entries.map((e) => e.url);
     expect(urls).toContain(`${SITE_URL}${NOTES_INDEX.path}`);
+    expect(NOTES_MODIFIED).toBe("2026-12-13");
     for (const e of entries.filter((e) => e.url.startsWith(`${SITE_URL}/notes`))) {
-      expect(e.lastModified, e.url).toBe("2026-11-15");
+      expect(e.lastModified, e.url).toBe(NOTES_MODIFIED);
     }
     const llms = readFileSync("public/llms.txt", "utf8");
     for (const note of NOTES) {
