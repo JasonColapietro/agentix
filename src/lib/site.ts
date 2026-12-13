@@ -2,9 +2,8 @@
  * Canonical site origin for Agentix (the tracker) and a pointer to the builder.
  *
  * agentix.suedeai.ai is THIS app — the operator's portfolio tracker.
- * agents.suedeai.ai is the SEPARATE builder (Suede AI Agent Studio) where agents
- * are made and launched. Agentix links out to the builder's public surfaces
- * (`/rankings`, `/grade`, each agent's x402 listing) but never re-implements them.
+ * Studio publishes product pages and rankings at suedeai.app. Account
+ * actions, published agents and discovery APIs stay on agents.suedeai.ai.
  */
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://agentix.suedeai.ai";
@@ -12,11 +11,14 @@ export const SITE_URL =
 export const BUILDER_URL =
   process.env.NEXT_PUBLIC_BUILDER_URL ?? "https://suedeai.app";
 
+const STUDIO_APP_URL =
+  process.env.NEXT_PUBLIC_STUDIO_APP_URL ?? "https://agents.suedeai.ai";
+
 /**
  * Last content change per public surface, as YYYY-MM-DD, from git history.
  * Feeds the sitemap <lastmod> and JSON-LD dateModified so the two agree.
  * Bump the matching entry in the same commit that changes that surface's
- * visible content (tests/sitemap-lastmod.test.ts checks the shape).
+ * visible content (tests/discovery-surfaces.test.ts checks the shape).
  *   home    - src/app/page.tsx, PortfolioApp, dashboard/*, SiteFooter, layout
  *   agents  - src/app/agent/*, AgentProfileContent, AgentDetailApp,
  *             agent-profiles.ts, agent-seo.ts, data/seed.ts, SiteFooter
@@ -24,10 +26,10 @@ export const BUILDER_URL =
  *   notes   - src/lib/notes.ts, src/app/notes/*, NoteBody, SiteFooter
  */
 export const CONTENT_LAST_MODIFIED = {
-  home: "2026-12-05",
-  agents: "2026-11-15",
-  aiInstructions: "2026-10-12",
-  notes: "2026-11-15",
+  home: "2026-12-13",
+  agents: "2026-12-13",
+  aiInstructions: "2026-12-13",
+  notes: "2026-12-13",
 } as const;
 
 /**
@@ -37,14 +39,14 @@ export const CONTENT_LAST_MODIFIED = {
  */
 export const OG_IMAGE_URL = "https://agentix.suedeai.ai/og.png";
 
-/** Deep links into the builder's public surfaces (link, don't duplicate). */
+/** Link to each route on its serving host. */
 export const builderLinks = {
   rankings: `${BUILDER_URL}/rankings/best-ai-agent-builders`,
-  grade: `${BUILDER_URL}/grade`,
+  grade: `${STUDIO_APP_URL}/grade`,
   /** Public agent page on the builder: /a/{slug}. */
-  agent: (slug: string) => `${BUILDER_URL}/a/${slug}`,
+  agent: (slug: string) => `${STUDIO_APP_URL}/a/${slug}`,
   /** x402 discovery doc for an agent. */
-  x402: (slug: string) => `${BUILDER_URL}/api/agents/${slug}/.well-known/x402`,
+  x402: (slug: string) => `${STUDIO_APP_URL}/api/agents/${slug}/.well-known/x402`,
 } as const;
 
 /**
