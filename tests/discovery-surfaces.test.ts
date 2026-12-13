@@ -79,4 +79,13 @@ describe("search and answer-engine surfaces", () => {
     expect(aiInstructions).toContain(`<meta name="twitter:image" content="${OG_IMAGE_URL}">`);
     expect(aiInstructions).not.toContain("app.suedeai.ai/opengraph.png");
   });
+
+  it("describes the Agentix sharing image on the static citation guide", () => {
+    const html = readFileSync("public/ai-instructions.html", "utf8");
+    const alt = "Agentix’s “Agent portfolio earnings tracker” covers USDC earned on Base, calls, grades, trends and goals for x402 agents.";
+    expect(html).toContain(`<meta property="og:image:alt" content="${alt}">`);
+    expect(html).toContain(`<meta name="twitter:image:alt" content="${alt}">`);
+    expect(html).toContain('<meta property="og:image:width" content="1200">');
+    expect(html).toContain('<meta property="og:image:height" content="630">');
+  });
 });
