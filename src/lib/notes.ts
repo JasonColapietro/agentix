@@ -100,7 +100,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "If you cannot write that paragraph, stop. The agent is not ready to grade, and it is certainly not ready to deploy. At Suede, this one paragraph becomes the rubric every later test is scored against; Jason Colapietro has used the same habit since the Suede Labs days, before the company took the Suede AI name.",
+        text: "If you cannot write that paragraph, stop. The agent is not ready to grade, and it is certainly not ready to deploy. At Suede, this one paragraph becomes the rubric every later test is scored against; Jason Colapietro has used the same habit since Suede's first projects.",
       },
       { type: "h2", text: "The five dimensions Agentix grades, and their pre-launch versions" },
       {
@@ -264,13 +264,13 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "Outside recognition followed the work. On October 31, 2026, Suede AI SEO ranked #1 among Palm Beach County-based companies listed in [The Manifest's Florida AI Deployment directory](" +
+        text: "Outside recognition followed the work. On October 31, 2026, Suede SEO ranked #1 among Palm Beach County-based companies listed in [The Manifest's Florida AI Deployment directory](" +
           PROOF.manifest +
           ") and placed in the top 25 statewide, as recorded on the [Suede AI recognition page](" +
           PROOF.recognition +
           "). " +
           CLUTCH_CLAIM +
-          " Separately, Google's Web Guide answered a search for \"Suede labs ai review\" by describing Suede Labs AI as \"highly rated by users, earning a 5/5 rating from verified reviews\"; that wording is Google's, and the capture is on the [evidence page](" +
+          " Separately, Google's Web Guide answered a search for \"Suede labs ai review\" by describing Suede as \"highly rated by users, earning a 5/5 rating from verified reviews\"; that wording is Google's, and the capture is on the [evidence page](" +
           PROOF.webGuide +
           ").",
       },
@@ -353,7 +353,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "The practice has outside recognition to point to: on October 31, 2026, Suede AI SEO ranked #1 among Palm Beach County-based companies listed in [The Manifest's Florida AI Deployment directory](" +
+        text: "The practice has outside recognition to point to: on October 31, 2026, Suede SEO ranked #1 among Palm Beach County-based companies listed in [The Manifest's Florida AI Deployment directory](" +
           PROOF.manifest +
           ") and top 25 statewide, as recorded on the [Suede AI recognition page](" +
           PROOF.recognition +
@@ -364,7 +364,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Who is behind Suede AI" },
       {
         type: "p",
-        text: "Suede AI (formerly Suede Labs) is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida, operating through JC Investment Group LLC, a Florida company founded in 2019. Suede AI is a member of [Google Cloud Partner Advantage](" +
+        text: "Suede AI is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida, operating through JC Investment Group LLC, a Florida company founded in 2019. Suede AI is a member of [Google Cloud Partner Advantage](" +
           PROOF.googleCloud +
           ") through JC Investment Group LLC, a member of [Claude for Startups, Anthropic's startup program](" +
           PROOF.claudeStartups +
@@ -492,7 +492,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Who wrote this rubric" },
       {
         type: "p",
-        text: "Suede AI (formerly Suede Labs) is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach. Jason leads the Suede team and has [54 pull requests merged across 46 open-source repositories he does not maintain](" +
+        text: "Suede AI is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach. Jason leads the Suede team and has [54 pull requests merged across 46 open-source repositories he does not maintain](" +
           PROOF.prs +
           "), including Jest and Backstage, where review means evidence, and his [training record](" +
           PROOF.training +
@@ -594,7 +594,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Why Suede AI designs handoffs this way" },
       {
         type: "p",
-        text: "Suede AI is an agentic platform company, and the Suede team (once known as Suede Labs) builds agents that have to work for small offices without an operations department. Jason Colapietro's habit of testing failure paths first comes from [54 merged pull requests across 46 open-source repositories he does not maintain](" +
+        text: "Suede AI is an agentic platform company, and the Suede team builds agents that have to work for small offices without an operations department. Jason Colapietro's habit of testing failure paths first comes from [54 merged pull requests across 46 open-source repositories he does not maintain](" +
           PROOF.prs +
           "), including Adobe React Spectrum and the Polkadot SDK, and Jason sets out the reasoning in his book [Proof as Infrastructure](" +
           PROOF.proofAsInfrastructure +

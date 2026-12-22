@@ -87,7 +87,7 @@ const jsonLd = {
       "@type": "Organization",
       "@id": SUEDE_ORG_ID,
       name: "Suede",
-      alternateName: ["Suede AI","Suede Labs AI","Suede Labs"],
+      alternateName: ["Suede AI","Suede Labs"],
       url: "https://suedeai.ai",
       foundingDate: "2024",
       founder: { "@id": JASON_PERSON_ID },
