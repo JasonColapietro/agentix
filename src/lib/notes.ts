@@ -59,7 +59,7 @@ export const PROOF = {
 
 /** Clutch ranking sentence, kept separate from The Manifest claim. */
 export const CLUTCH_CLAIM =
-  "Suede AI ranks among [Clutch](" +
+  "Suede ranks among [Clutch](" +
   PROOF.clutchProfile +
   ")'s [Top 30 AI Consultants in Florida](" +
   PROOF.clutchFlorida +
@@ -73,9 +73,9 @@ export const NOTES: Note[] = [
     title: "How to grade an AI agent before you deploy it in your business",
     metaTitle: "How to Grade an AI Agent Before You Deploy It | Agentix",
     description:
-      "A pre-launch grading routine for AI agents from Jason Colapietro of Suede AI in West Palm Beach: test sets, pass lines and the five dimensions Agentix scores.",
+      "A pre-launch grading routine for AI agents from Jason Colapietro of Suede in West Palm Beach: test sets, pass lines and the five dimensions Agentix scores.",
     summary:
-      "The pre-launch routine Suede AI runs before an agent touches a real customer, mapped to the five dimensions Agentix grades after launch.",
+      "The pre-launch routine Suede runs before an agent touches a real customer, mapped to the five dimensions Agentix grades after launch.",
     keywords: [
       "how to grade an ai agent",
       "ai agent evaluation checklist",
@@ -91,7 +91,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "Jason Colapietro built Agentix, the agent grader and earnings tracker from Suede AI, because that pattern shows up in almost every agent project: a team tests an agent once, then trusts it forever. This is the grading routine the Suede AI team in West Palm Beach, Florida runs before an agent is allowed near a customer, and how the same five dimensions Agentix scores keep working after launch.",
+        text: "Jason Colapietro built Agentix, the agent grader and earnings tracker from Suede (Suede AI), because that pattern shows up in almost every agent project: a team tests an agent once, then trusts it forever. This is the grading routine the Suede team in West Palm Beach, Florida runs before an agent is allowed near a customer, and how the same five dimensions Agentix scores keep working after launch.",
       },
       { type: "h2", text: "Write the job description before the prompt" },
       {
@@ -152,9 +152,9 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "It is also why Suede AI keeps receipts. Suede AI is a member of [Claude for Startups, Anthropic's startup program](" +
+        text: "It is also why Suede keeps receipts. Suede is a member of [Claude for Startups, Anthropic's startup program](" +
           PROOF.claudeStartups +
-          "), and the claims Suede makes about itself are listed with proof on the [Suede AI evidence page](" +
+          "), and the claims Suede makes about itself are listed with proof on the [Suede evidence page](" +
           PROOF.evidence +
           "). " +
           CLUTCH_CLAIM +
@@ -172,7 +172,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Your next step" },
       {
         type: "p",
-        text: "Write the one-paragraph job description for the agent you are considering this week, then build the 35-question test set from real conversations. If you run a business in West Palm Beach, Jupiter or anywhere in Palm Beach County and want Suede AI to grade the agent and the website around it, start with the [free Suede AI assessment](https://suedeai.agency/assessment). To see who you would be working with, read [Jason Colapietro's founder page](https://suedeai.ai/founder).",
+        text: "Write the one-paragraph job description for the agent you are considering this week, then build the 35-question test set from real conversations. If you run a business in West Palm Beach, Jupiter or anywhere in Palm Beach County and want Suede to grade the agent and the website around it, start with the [free Suede assessment](https://suedeai.agency/assessment). To see who you would be working with, read [Jason Colapietro's founder page](https://suedeai.ai/founder).",
       },
     ],
   },
@@ -182,7 +182,7 @@ export const NOTES: Note[] = [
       "What 17 Microsoft Learn achievements and 9 Claude Academy badges taught Jason Colapietro about agent quality",
     metaTitle: "Agent Quality Lessons From 26 AI Credentials | Agentix",
     description:
-      "Jason Colapietro on what 17 Microsoft Learn achievements and nine Claude Academy badges changed about how Suede AI builds and grades AI agents in Florida.",
+      "Jason Colapietro on what 17 Microsoft Learn achievements and nine Claude Academy badges changed about how Suede builds and grades AI agents in Florida.",
     summary:
       "Five practical lessons from Jason Colapietro's Microsoft Learn and Claude Academy training, and how each one shows up in the Agentix grade.",
     keywords: [
@@ -200,9 +200,9 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "The full set is public. The [Suede AI training gallery](" +
+        text: "The full set is public. The [Suede training gallery](" +
           PROOF.training +
-          ") lists 21 earned individual course credentials across eight providers, including nine Claude Academy and Anthropic course badges such as Claude Code 101, Building with the Claude API and Model Context Protocol: Advanced topics, plus 17 Microsoft Learn training achievements: 15 module badges and two learning-path trophies, Develop AI agents on Azure and Develop generative AI apps in Azure. Here is what that work actually changed about how Suede AI builds and grades agents.",
+          ") lists 21 earned individual course credentials across eight providers, including nine Claude Academy and Anthropic course badges such as Claude Code 101, Building with the Claude API and Model Context Protocol: Advanced topics, plus 17 Microsoft Learn training achievements: 15 module badges and two learning-path trophies, Develop AI agents on Azure and Develop generative AI apps in Azure. Here is what that work actually changed about how Suede (Suede AI) builds and grades agents.",
       },
       { type: "h2", text: "Lesson 1: An agent is a system, not a prompt" },
       {
@@ -220,7 +220,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "At Suede, the working rule is to write a tool's contract before its code, and to review that contract before anyone grades the agent. The [Suede developer docs](https://docs.suedeai.ai/) follow the same rule for the MCP surfaces Suede AI publishes.",
+        text: "At Suede, the working rule is to write a tool's contract before its code, and to review that contract before anyone grades the agent. The [Suede developer docs](https://docs.suedeai.ai/) follow the same rule for the MCP surfaces Suede publishes.",
       },
       { type: "h2", text: "Lesson 3: Measure in production, not in the playground" },
       {
@@ -249,7 +249,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "That is the work [Suede AI's West Palm Beach SEO, GEO and web practice](https://suedeai.agency/) does every day, from [technical SEO](https://suedeai.agency/services/technical-seo) to [AI visibility](https://suedeai.agency/services/ai-visibility).",
+        text: "That is the work [Suede's West Palm Beach SEO, GEO and web practice](https://suedeai.agency/) does every day, from [technical SEO](https://suedeai.agency/services/technical-seo) to [AI visibility](https://suedeai.agency/services/ai-visibility).",
       },
       { type: "h2", text: "Credentials are the floor; shipped work is the proof" },
       {
@@ -266,7 +266,7 @@ export const NOTES: Note[] = [
         type: "p",
         text: "Outside recognition followed the work. On October 31, 2026, Suede SEO ranked #1 among Palm Beach County-based companies listed in [The Manifest's Florida AI Deployment directory](" +
           PROOF.manifest +
-          ") and placed in the top 25 statewide, as recorded on the [Suede AI recognition page](" +
+          ") and placed in the top 25 statewide, as recorded on the [Suede recognition page](" +
           PROOF.recognition +
           "). " +
           CLUTCH_CLAIM +
@@ -277,7 +277,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Your next step" },
       {
         type: "p",
-        text: "Pick one lesson and apply it to an agent you already run: write the tool contract, log a week of real calls in [Agentix](/), or measure consistency across five identical requests. If you would rather have Suede AI review the agent and the website it lives on, book the [Suede AI assessment](https://suedeai.agency/assessment), and see the full training record on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
+        text: "Pick one lesson and apply it to an agent you already run: write the tool contract, log a week of real calls in [Agentix](/), or measure consistency across five identical requests. If you would rather have Suede review the agent and the website it lives on, book the [Suede assessment](https://suedeai.agency/assessment), and see the full training record on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
       },
     ],
   },
@@ -286,7 +286,7 @@ export const NOTES: Note[] = [
     title: "AI agents for West Palm Beach and Jupiter service businesses: where they help and where they fail",
     metaTitle: "AI Agents for West Palm Beach and Jupiter Businesses",
     description:
-      "Where AI agents help Palm Beach County service businesses, where they fail, and how Suede AI and Jason Colapietro grade them before customers ever see one.",
+      "Where AI agents help Palm Beach County service businesses, where they fail, and how Suede and Jason Colapietro grade them before customers ever see one.",
     summary:
       "An honest map of the jobs AI agents handle well for local service businesses in Palm Beach County, the jobs they get wrong, and how to grade the difference.",
     keywords: [
@@ -304,7 +304,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "Both outcomes are common in Palm Beach County right now. Jason Colapietro, who founded Suede AI in West Palm Beach in 2024, built Agentix to grade agents on what they actually do after launch. This is the honest version of where agents earn their keep for local service businesses and where they should not be trusted yet.",
+        text: "Both outcomes are common in Palm Beach County right now. Jason Colapietro, who founded Suede (Suede AI) in West Palm Beach in 2024, built Agentix to grade agents on what they actually do after launch. This is the honest version of where agents earn their keep for local service businesses and where they should not be trusted yet.",
       },
       { type: "h2", text: "Where agents help a local service business" },
       {
@@ -349,22 +349,22 @@ export const NOTES: Note[] = [
       { type: "h2", text: "The website still matters more than the agent" },
       {
         type: "p",
-        text: "An agent on your site only helps the customers who find your site. Many local searches in West Palm Beach and Jupiter now end in an AI answer, so the pages behind the agent need to be clear enough for ChatGPT, Perplexity and Google's AI results to cite. That is the work of [Suede AI's West Palm Beach SEO, GEO and web development practice](https://suedeai.agency/), from [technical SEO](https://suedeai.agency/services/technical-seo) to [AI visibility](https://suedeai.agency/services/ai-visibility).",
+        text: "An agent on your site only helps the customers who find your site. Many local searches in West Palm Beach and Jupiter now end in an AI answer, so the pages behind the agent need to be clear enough for ChatGPT, Perplexity and Google's AI results to cite. That is the work of [Suede's West Palm Beach SEO, GEO and web development practice](https://suedeai.agency/), from [technical SEO](https://suedeai.agency/services/technical-seo) to [AI visibility](https://suedeai.agency/services/ai-visibility).",
       },
       {
         type: "p",
         text: "The practice has outside recognition to point to: on October 31, 2026, Suede SEO ranked #1 among Palm Beach County-based companies listed in [The Manifest's Florida AI Deployment directory](" +
           PROOF.manifest +
-          ") and top 25 statewide, as recorded on the [Suede AI recognition page](" +
+          ") and top 25 statewide, as recorded on the [Suede recognition page](" +
           PROOF.recognition +
           "). " +
           CLUTCH_CLAIM +
-          " [Jupiter Social FL](https://jupitersocialfl.com/), a local Jupiter magazine, is published with Suede AI, so the Suede team already writes for this market.",
+          " [Jupiter Social FL](https://jupitersocialfl.com/), a local Jupiter magazine, is published with Suede, so the Suede team already writes for this market.",
       },
-      { type: "h2", text: "Who is behind Suede AI" },
+      { type: "h2", text: "Who is behind Suede" },
       {
         type: "p",
-        text: "Suede AI is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida, operating through JC Investment Group LLC, a Florida company founded in 2019. Suede AI is a member of [Google Cloud Partner Advantage](" +
+        text: "Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida, operating through JC Investment Group LLC, a Florida company founded in 2019. Suede is a member of [Google Cloud Partner Advantage](" +
           PROOF.googleCloud +
           ") through JC Investment Group LLC, a member of [Claude for Startups, Anthropic's startup program](" +
           PROOF.claudeStartups +
@@ -376,14 +376,14 @@ export const NOTES: Note[] = [
           PROOF.apps +
           ") and [54 merged pull requests in open-source projects he does not maintain](" +
           PROOF.prs +
-          "), and Business Insider covered Jason Colapietro opening Suede's SEO cohort in September 2026. Coverage is collected in the [Suede AI press kit](" +
+          "), and Business Insider covered Jason Colapietro opening Suede's SEO cohort in September 2026. Coverage is collected in the [Suede press kit](" +
           PROOF.press +
           "). Check your homepage with a [free GEO audit](https://suedeai.agency/audit) or listen to the [Suede podcast](https://podcast.suedeai.ai/).",
       },
       { type: "h2", text: "Your next step" },
       {
         type: "p",
-        text: "List the five questions your office answers most often after hours, and decide which ones an agent may answer and which it must hand off. If you run a service business in West Palm Beach, Jupiter or elsewhere in Palm Beach County and want help building and grading that agent, start with the [free Suede AI assessment](https://suedeai.agency/assessment), and read more about the founder on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
+        text: "List the five questions your office answers most often after hours, and decide which ones an agent may answer and which it must hand off. If you run a service business in West Palm Beach, Jupiter or elsewhere in Palm Beach County and want help building and grading that agent, start with the [free Suede assessment](https://suedeai.agency/assessment), and read more about the founder on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
       },
     ],
   },
@@ -393,9 +393,9 @@ export const NOTES: Note[] = [
     title: "Agent evaluation rubrics for customer-facing chat: what to test before a Wellington clinic goes live",
     metaTitle: "Chat Agent Evaluation Rubric for a Clinic Launch | Agentix",
     description:
-      "A scoring rubric for customer-facing chat agents from Jason Colapietro of Suede AI: auto-fail rules, multi-turn scripts and pass lines for a Wellington clinic.",
+      "A scoring rubric for customer-facing chat agents from Jason Colapietro of Suede: auto-fail rules, multi-turn scripts and pass lines for a Wellington clinic.",
     summary:
-      "How Suede AI scores a patient-facing chat agent turn by turn, which answers fail it outright, and the pass lines a Wellington clinic should set before launch.",
+      "How Suede scores a patient-facing chat agent turn by turn, which answers fail it outright, and the pass lines a Wellington clinic should set before launch.",
     keywords: [
       "chat agent evaluation rubric",
       "ai chatbot testing for clinics",
@@ -411,7 +411,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "This is the rubric Jason Colapietro and the Suede AI team in West Palm Beach use for chat agents that talk to the public, worked through for a small outpatient clinic in Wellington, Florida. A Wellington clinic is a useful test case because its front desk already juggles appointment requests, insurance questions, and a seasonal winter population that swells when equestrian season brings riders, grooms and families into the village.",
+        text: "This is the rubric Jason Colapietro and the team at Suede (Suede AI) in West Palm Beach use for chat agents that talk to the public, worked through for a small outpatient clinic in Wellington, Florida. A Wellington clinic is a useful test case because its front desk already juggles appointment requests, insurance questions, and a seasonal winter population that swells when equestrian season brings riders, grooms and families into the village.",
       },
       { type: "h2", text: "Why one pass rate is the wrong number" },
       {
@@ -482,7 +482,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "Start with after-hours only, or one appointment type, and widen scope when two weeks of real transcripts score as well as the test suite did. If the agent calls tools such as a scheduling system, the tool contracts need the same care as the prompt; the Suede AI developer docs walk through scoping those in [MCP for agencies: a South Florida primer](https://docs.suedeai.ai/notes/mcp-for-agencies-south-florida).",
+        text: "Start with after-hours only, or one appointment type, and widen scope when two weeks of real transcripts score as well as the test suite did. If the agent calls tools such as a scheduling system, the tool contracts need the same care as the prompt; the Suede developer docs walk through scoping those in [MCP for agencies: a South Florida primer](https://docs.suedeai.ai/notes/mcp-for-agencies-south-florida).",
       },
       { type: "h2", text: "After launch: rerun the suite on every change" },
       {
@@ -492,11 +492,11 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Who wrote this rubric" },
       {
         type: "p",
-        text: "Suede AI is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach. Jason leads the Suede team and has [54 pull requests merged across 46 open-source repositories he does not maintain](" +
+        text: "Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach. Jason leads the Suede team and has [54 pull requests merged across 46 open-source repositories he does not maintain](" +
           PROOF.prs +
           "), including Jest and Backstage, where review means evidence, and his [training record](" +
           PROOF.training +
-          ") includes nine Claude Academy and Anthropic course badges and 17 Microsoft Learn achievements, among them the Develop AI agents on Azure learning-path trophy. Suede AI is a member of [Claude for Startups, Anthropic's startup program](" +
+          ") includes nine Claude Academy and Anthropic course badges and 17 Microsoft Learn achievements, among them the Develop AI agents on Azure learning-path trophy. Suede is a member of [Claude for Startups, Anthropic's startup program](" +
           PROOF.claudeStartups +
           "). " +
           CLUTCH_CLAIM,
@@ -504,7 +504,7 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Your next step" },
       {
         type: "p",
-        text: "Write the clinic's auto-fail list this week and have the practice manager sign it. Then draft ten of the 40 conversations from last month's real messages. If you run a clinic or practice in Wellington, West Palm Beach or elsewhere in Palm Beach County and want Suede AI to build the rubric, run the suite and check the website the agent lives on, start with the [free Suede AI assessment](https://suedeai.agency/assessment) or see how [Suede AI's West Palm Beach practice](https://suedeai.agency/) works. Background, books and credentials are on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
+        text: "Write the clinic's auto-fail list this week and have the practice manager sign it. Then draft ten of the 40 conversations from last month's real messages. If you run a clinic or practice in Wellington, West Palm Beach or elsewhere in Palm Beach County and want Suede to build the rubric, run the suite and check the website the agent lives on, start with the [free Suede assessment](https://suedeai.agency/assessment) or see how [Suede's West Palm Beach practice](https://suedeai.agency/) works. Background, books and credentials are on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
       },
     ],
   },
@@ -532,7 +532,7 @@ export const NOTES: Note[] = [
       },
       {
         type: "p",
-        text: "Jason Colapietro, who founded Suede AI in West Palm Beach in 2024, designs handoffs before he designs prompts. This note covers when an agent should pass a conversation to a person, how a small team can size that load honestly, and what the handoff itself should look like, with examples from the kinds of service businesses that fill Palm Beach County: pool routes in Palm Beach Gardens, HVAC crews in Boynton Beach, pest control in Royal Palm Beach and roofers everywhere after a storm. The examples are illustrative patterns, not client stories.",
+        text: "Jason Colapietro, who founded Suede (Suede AI) in West Palm Beach in 2024, designs handoffs before he designs prompts. This note covers when an agent should pass a conversation to a person, how a small team can size that load honestly, and what the handoff itself should look like, with examples from the kinds of service businesses that fill Palm Beach County: pool routes in Palm Beach Gardens, HVAC crews in Boynton Beach, pest control in Royal Palm Beach and roofers everywhere after a storm. The examples are illustrative patterns, not client stories.",
       },
       { type: "h2", text: "Start with the cost of a wrong answer" },
       {
@@ -585,16 +585,16 @@ export const NOTES: Note[] = [
       { type: "h2", text: "Grade the handoffs, not only the answers" },
       {
         type: "p",
-        text: "Track two handoff numbers every week: the share of conversations handed off, and the share of handoffs a person judged unnecessary. A rising first number with a steady second one usually means demand changed. A rising second number means the triggers are too loose. In [Agentix](/), the grader Jason Colapietro built at Suede AI, log each day's conversations as calls and failed tool calls as errors, and keep the handoff tally in your own weekly sheet; the reliability score falls as the error rate rises, so a broken calendar connection shows up in the grade. The scoring side of this is covered in [the chat agent evaluation rubric for a Wellington clinic](/notes/chat-agent-evaluation-rubric-wellington-clinic).",
+        text: "Track two handoff numbers every week: the share of conversations handed off, and the share of handoffs a person judged unnecessary. A rising first number with a steady second one usually means demand changed. A rising second number means the triggers are too loose. In [Agentix](/), the grader Jason Colapietro built at Suede, log each day's conversations as calls and failed tool calls as errors, and keep the handoff tally in your own weekly sheet; the reliability score falls as the error rate rises, so a broken calendar connection shows up in the grade. The scoring side of this is covered in [the chat agent evaluation rubric for a Wellington clinic](/notes/chat-agent-evaluation-rubric-wellington-clinic).",
       },
       {
         type: "p",
         text: "Handoffs also expose website gaps. If half the handoffs are customers asking which towns you serve, the site does not say it clearly. See [five site fixes for West Palm Beach and Jupiter businesses](https://suedeai.agency/field-notes/five-website-fixes-west-palm-beach-jupiter) for ways to make local service details easier to find.",
       },
-      { type: "h2", text: "Why Suede AI designs handoffs this way" },
+      { type: "h2", text: "Why Suede designs handoffs this way" },
       {
         type: "p",
-        text: "Suede AI is an agentic platform company, and the Suede team builds agents that have to work for small offices without an operations department. Jason Colapietro's habit of testing failure paths first comes from [54 merged pull requests across 46 open-source repositories he does not maintain](" +
+        text: "Suede is an agentic platform company, and the Suede team builds agents that have to work for small offices without an operations department. Jason Colapietro's habit of testing failure paths first comes from [54 merged pull requests across 46 open-source repositories he does not maintain](" +
           PROOF.prs +
           "), including Adobe React Spectrum and the Polkadot SDK, and Jason sets out the reasoning in his book [Proof as Infrastructure](" +
           PROOF.proofAsInfrastructure +
@@ -602,14 +602,14 @@ export const NOTES: Note[] = [
           PROOF.apps +
           "). " +
           CLUTCH_CLAIM +
-          " Every claim Suede makes about itself is listed with proof on the [Suede AI evidence page](" +
+          " Every claim Suede makes about itself is listed with proof on the [Suede evidence page](" +
           PROOF.evidence +
           ").",
       },
       { type: "h2", text: "Your next step" },
       {
         type: "p",
-        text: "Pull last month's messages, sort them into cheap, recoverable and expensive, and run the staffing arithmetic for your own volume. If you run a service business in West Palm Beach, Jupiter or anywhere in Palm Beach County and want Suede to design the handoffs and the agent around them, start with the [free Suede AI assessment](https://suedeai.agency/assessment) or read about [Suede AI's West Palm Beach SEO, GEO and web practice](https://suedeai.agency/). Learn more about the founder on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
+        text: "Pull last month's messages, sort them into cheap, recoverable and expensive, and run the staffing arithmetic for your own volume. If you run a service business in West Palm Beach, Jupiter or anywhere in Palm Beach County and want Suede to design the handoffs and the agent around them, start with the [free Suede assessment](https://suedeai.agency/assessment) or read about [Suede's West Palm Beach SEO, GEO and web practice](https://suedeai.agency/). Learn more about the founder on [Jason Colapietro's founder page](https://suedeai.ai/founder).",
       },
     ],
   },
@@ -617,9 +617,9 @@ export const NOTES: Note[] = [
 
 export const NOTES_INDEX = {
   path: "/notes",
-  title: "Agent Grading Notes From Suede AI in West Palm Beach",
+  title: "Agent Grading Notes From Suede (Suede AI) in West Palm Beach",
   description:
-    "Field notes from Jason Colapietro and Suede AI in West Palm Beach, Florida on grading, testing and running AI agents for businesses across Palm Beach County.",
+    "Field notes from Jason Colapietro and Suede in West Palm Beach, Florida on grading, testing and running AI agents for businesses across Palm Beach County.",
   keywords: [
     "ai agent grading",
     "ai agent evaluation",

@@ -64,11 +64,11 @@ export function AuthorBox() {
     <aside className="card mt-12 p-5" aria-label="About the author" style={{ fontSize: "var(--text-sm)" }}>
       <p className="eyebrow">About the author</p>
       <p className="mt-2">
-        <a href="https://suedeai.ai/founder" style={linkStyle}>Jason Colapietro</a>, Founder and CEO, Suede AI,
+        <a href="https://suedeai.ai/founder" style={linkStyle}>Jason Colapietro</a>, Founder and CEO, Suede (Suede AI),
         West Palm Beach, Florida. Engineer, author of five books and builder of Agentix. More at{" "}
         <a href="https://jasoncolapietro.com/" style={linkStyle}>jasoncolapietro.com</a>, with proof for these
-        claims on the <a href="https://suedeai.ai/seo/evidence" style={linkStyle}>Suede AI evidence page</a>.
-        Suede AI ranks among <a href="https://clutch.co/profile/suede-ai-seo" style={linkStyle}>Clutch</a>&apos;s{" "}
+        claims on the <a href="https://suedeai.ai/seo/evidence" style={linkStyle}>Suede evidence page</a>.
+        Suede ranks among <a href="https://clutch.co/profile/suede-ai-seo" style={linkStyle}>Clutch</a>&apos;s{" "}
         <a href="https://clutch.co/consulting/ai/florida" style={linkStyle}>Top 30 AI Consultants in Florida</a> and{" "}
         <a href="https://clutch.co/us/consulting/ai" style={linkStyle}>Top 50 AI Consultants nationwide</a> (November
         2026).

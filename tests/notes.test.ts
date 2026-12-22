@@ -69,7 +69,7 @@ describe("notes articles", () => {
     // Clutch claim exactly once, worded verbatim, never merged with The Manifest
     expect(count(body, /Clutch\]\(/g)).toBe(1);
     expect(text).toContain(
-      "Suede AI ranks among Clutch's Top 30 AI Consultants in Florida and Top 50 AI Consultants nationwide (November 2026).",
+      "Suede ranks among Clutch's Top 30 AI Consultants in Florida and Top 50 AI Consultants nationwide (November 2026).",
     );
     for (const block of note!.blocks) {
       if (block.type === "p" && block.text.includes("Clutch")) expect(block.text).not.toMatch(/Manifest/);
@@ -119,7 +119,7 @@ describe("notes articles", () => {
     const entries = sitemap();
     const urls = entries.map((e) => e.url);
     expect(urls).toContain(`${SITE_URL}${NOTES_INDEX.path}`);
-    expect(NOTES_MODIFIED).toBe("2026-12-13");
+    expect(NOTES_MODIFIED).toBe("2026-12-22");
     for (const e of entries.filter((e) => e.url.startsWith(`${SITE_URL}/notes`))) {
       expect(e.lastModified, e.url).toBe(NOTES_MODIFIED);
     }

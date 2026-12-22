@@ -46,7 +46,7 @@ export default function NotesIndexPage() {
           Grading AI agents, from West Palm Beach
         </h1>
         <p className="mt-4" style={{ fontSize: "var(--text-lede)", color: "var(--text-muted)" }}>
-          Field notes from Jason Colapietro and the Suede AI team on testing, grading and running AI agents for
+          Field notes from Jason Colapietro and the team at Suede (Suede AI) on testing, grading and running AI agents for
           businesses in West Palm Beach, Jupiter and across Palm Beach County, Florida.
         </p>
         <ul className="mt-10 flex flex-col gap-5">
@@ -63,7 +63,7 @@ export default function NotesIndexPage() {
           ))}
         </ul>
       </main>
-      <SiteFooter sourceLabel="Suede AI notes" />
+      <SiteFooter sourceLabel="Suede notes" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(notesIndexJsonLd()).replace(/</g, "\\u003c") }}

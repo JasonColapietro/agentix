@@ -61,6 +61,35 @@ describe("Suede naming rules", () => {
     expect(readFileSync("src/components/SiteFooter.tsx", "utf8")).toContain("<SuedeNetwork />");
   });
 
+  // Everywhere else in page copy, Suede AI appears only in those two forms:
+  // the first company mention in each note, the note byline and author box,
+  // the notes index title and the llms.txt heading take "Suede (Suede AI)", and
+  // later mentions say plain "Suede". Exempt: the name line, alternateName,
+  // keyword lists, code comments and the product name "Suede AI Agent Studio".
+  it("uses Suede AI in page copy only in the two rule 2 forms", () => {
+    const hits: string[] = [];
+    for (const { path, text } of PUBLIC_SOURCES) {
+      text.split("\n").forEach((raw, i) => {
+        const trimmed = raw.trim();
+        if (/^(\*|\/\/|\/\*)/.test(trimmed) || /alternateName|keywords|BRAND_KEYWORDS/i.test(raw)) return;
+        const line = raw
+          .split(NAME_LINE).join("")
+          .split("Suede (also known as Suede AI)").join("")
+          .split("Suede (Suede AI)").join("")
+          .split("Suede AI Agent Studio").join("");
+        if (line.includes("Suede AI")) hits.push(`${path}:${i + 1}`);
+      });
+    }
+    expect(hits).toEqual([]);
+  });
+
+  it("puts the label form in the notes title, byline, author box and llms.txt heading", () => {
+    expect(readFileSync("src/lib/notes.ts", "utf8")).toContain('title: "Agent Grading Notes From Suede (Suede AI) in West Palm Beach"');
+    expect(readFileSync("src/app/notes/[slug]/page.tsx", "utf8")).toContain("Suede (Suede AI), West Palm Beach, Florida · <time");
+    expect(readFileSync("src/components/NoteBody.tsx", "utf8")).toContain("Founder and CEO, Suede (Suede AI),");
+    expect(readFileSync("public/llms.txt", "utf8")).toContain("\n## Built by Suede (Suede AI)\n");
+  });
+
   it("never calls Suede AI or Suede Labs a former name", () => {
     // Find the keyword, then inspect a short window around it (no whole-file
     // backtracking regex).
