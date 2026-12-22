@@ -29,7 +29,7 @@ export const CONTENT_LAST_MODIFIED = {
   home: "2026-12-13",
   agents: "2026-12-13",
   aiInstructions: "2026-12-13",
-  notes: "2026-12-13",
+  notes: "2026-12-22",
 } as const;
 
 /**

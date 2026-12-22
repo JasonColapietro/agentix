@@ -70,7 +70,7 @@ export default async function NotePage({ params }: NotePageProps) {
           <h1 className="display" style={{ fontSize: "var(--text-h2)" }}>{note.title}</h1>
           <p className="mono mt-4" style={{ fontSize: "var(--text-xs)", color: "var(--text-muted)" }}>
             By <a href="https://suedeai.ai/founder" style={{ textDecoration: "underline" }}>Jason Colapietro</a> ·
-            Suede AI, West Palm Beach, Florida · <time dateTime={notePublished(note)}>{formatNoteDate(notePublished(note))}</time>
+            Suede (Suede AI), West Palm Beach, Florida · <time dateTime={notePublished(note)}>{formatNoteDate(notePublished(note))}</time>
           </p>
           <div className="mt-6">
             <NoteBody blocks={note.blocks} />
@@ -88,7 +88,7 @@ export default async function NotePage({ params }: NotePageProps) {
           </ul>
         </nav>
       </main>
-      <SiteFooter sourceLabel="Suede AI notes" asOf={formatNoteDate(notePublished(note), "short")} />
+      <SiteFooter sourceLabel="Suede notes" asOf={formatNoteDate(notePublished(note), "short")} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(noteJsonLd(note)).replace(/</g, "\\u003c") }}
