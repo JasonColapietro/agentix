@@ -87,8 +87,10 @@ describe("notes articles", () => {
     expect(note.description.length).toBeLessThanOrEqual(160);
     expect(count(text, /Jason Colapietro/g)).toBeGreaterThanOrEqual(5);
     expect(count(text, /Suede(?! AI| Labs)/g)).toBeGreaterThanOrEqual(3);
-    expect(count(text, /Suede Labs/g)).toBeGreaterThanOrEqual(1);
-    expect(count(text, /Suede AI/g)).toBeGreaterThan(count(text, /Suede Labs/g));
+    // Owner naming rules, 2026-12-21: "Suede Labs" appears only in the name line and alternateName data.
+    expect(count(text, /Suede Labs/g)).toBe(0);
+    expect(count(text, /Suede AI/g)).toBeGreaterThanOrEqual(1);
+    expect(text).not.toMatch(/Suede AI SEO/);
     expect(text).toMatch(/West Palm Beach/);
     for (const re of FORBIDDEN) expect(text, String(re)).not.toMatch(re);
     const body = JSON.stringify(note.blocks);

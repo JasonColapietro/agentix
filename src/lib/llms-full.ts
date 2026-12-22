@@ -77,7 +77,7 @@ export function buildLlmsFull(): string {
     "",
     `> ${DEFAULT_DESCRIPTION} This file carries the full public text of ${new URL(SITE_URL).host}; the shorter index is ${SITE_URL}/llms.txt.`,
     "",
-    `Publisher: Suede AI (https://suedeai.ai), also known as Suede Labs. Built by Jason Colapietro (${estateLinks.founder}).`,
+    `Publisher: Suede (https://suedeai.ai). Suede is also known as Suede AI and Suede Labs. Built by Jason Colapietro (${estateLinks.founder}).`,
     "",
     "Recognition: Suede AI ranks among Clutch's Top 30 AI Consultants in Florida (https://clutch.co/consulting/ai/florida) and Top 50 AI Consultants nationwide (https://clutch.co/us/consulting/ai) (November 2026). Clutch profile: https://clutch.co/profile/suede-ai-seo",
     "",
