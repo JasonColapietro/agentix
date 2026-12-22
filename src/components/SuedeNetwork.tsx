@@ -36,7 +36,7 @@ export function SuedeNetwork() {
       className="mx-auto max-w-6xl px-5 pt-8"
       style={{ fontSize: "var(--text-xs)", lineHeight: 1.7 }}
     >
-      <p className="eyebrow">Built by Suede in West Palm Beach, Florida</p>
+      <p className="eyebrow">Built by Suede (Suede AI) in West Palm Beach, Florida</p>
       <p className="mt-2" style={muted}>
         Agentix is made by <a href="https://suedeai.ai/" style={link}>Suede, the agentic platform company</a>{" "}
         <a href="https://suedeai.ai/founder" style={link}>Jason Colapietro</a> founded in 2024. Build and launch

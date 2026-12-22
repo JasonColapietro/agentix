@@ -49,6 +49,18 @@ describe("Suede naming rules", () => {
     }
   });
 
+  // Owner naming rule 2, 2026-12-21: "Suede AI is a current name. Use it in
+  // page titles, the first FAQ and repeated lines such as footers." Suede goes
+  // first, as "Suede (Suede AI)" or "Suede (also known as Suede AI)". The home
+  // title is product-named (Agentix) and no home FAQ answer names the company,
+  // so the sitewide footer block carries it.
+  it("credits the company in the sitewide footer as Suede (Suede AI), once", () => {
+    const footer = readFileSync("src/components/SuedeNetwork.tsx", "utf8");
+    expect(footer).toContain(">Built by Suede (Suede AI) in West Palm Beach, Florida</p>");
+    expect(count(footer, "(Suede AI)")).toBe(1);
+    expect(readFileSync("src/components/SiteFooter.tsx", "utf8")).toContain("<SuedeNetwork />");
+  });
+
   it("never calls Suede AI or Suede Labs a former name", () => {
     // Find the keyword, then inspect a short window around it (no whole-file
     // backtracking regex).
